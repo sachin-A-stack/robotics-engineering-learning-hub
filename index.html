@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="A structured, practical learning hub for robotics engineering: programming, ROS 2, simulation, controls, embedded systems and projects." />
+  <title>Robotics Engineering Learning Hub</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar">
+    <button class="icon-button mobile-menu-button" id="mobile-menu-button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <a class="brand" href="#/" aria-label="Robotics Engineering Learning Hub home">
+      <span class="brand-mark">R</span>
+      <span class="brand-copy"><strong>Robotics Engineering</strong><small>Learning Hub</small></span>
+    </a>
+    <div class="topbar-search-wrap">
+      <label class="search-box" for="global-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="global-search" type="search" placeholder="Search lessons, tools and topics…" autocomplete="off" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div id="search-results" class="search-results hidden" role="listbox" aria-label="Search results"></div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-button" id="theme-toggle" aria-label="Switch colour theme" title="Switch colour theme">◐</button>
+      <a class="topbar-dashboard" href="#/dashboard">My learning</a>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+    <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+      <div class="sidebar-topline">
+        <span class="sidebar-label">LEARNING PATH</span>
+        <span class="sidebar-version">v1.0</span>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-progress-heading"><span>Course progress</span><strong id="sidebar-progress-text">0%</strong></div>
+        <div class="progress-track"><span id="sidebar-progress-bar"></span></div>
+        <a href="#/dashboard" class="sidebar-dashboard-link">Open learning dashboard →</a>
+        <p class="sidebar-footnote">Built for learning by doing.</p>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="page-content" class="page-content"></div>
+      <footer class="site-footer">
+        <div><strong>Robotics Engineering Learning Hub</strong><span>Learn concepts. Build systems. Debug real problems.</span></div>
+        <div class="footer-links"><a href="#/resources">Resources</a><a href="#/compatibility">Compatibility</a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></div>
+      </footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="curriculum.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
